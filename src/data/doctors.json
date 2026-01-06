@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Suresh Krishnamurthy",
+    "qualification": "DM - Cardiology",
+    "specialization": "Cardiologist",
+    "experience": "31 Years",
+    "rating": 4.8,
+    "fee": 700,
+    "location": "Bangalore, Karnataka",
+    "address": "Fortis Hospital, Bannerghatta Road, Bangalore",
+    "contact": "987650001",
+    "image": "images/doc1.jpg",
+    "about": "Senior cardiologist with 31 years of expertise in handling cardiac issues and heart-related emergencies.",
+    "reviews": [
+      {
+        "patient": "Rajesh",
+        "rating": 5,
+        "comment": "Excellent cardiologist. Saved my uncle."
+      },
+      {
+        "patient": "Priya",
+        "rating": 4,
+        "comment": "Very professional and clear."
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "name": "Dr. Aditi Rao",
+    "qualification": "MBBS, MD - Dermatology",
+    "specialization": "Dermatologist",
+    "experience": "8 Years",
+    "rating": 4.6,
+    "fee": 500,
+    "location": "Bangalore, Karnataka",
+    "address": "Kaya Skin Clinic, Indiranagar, Bangalore",
+    "contact": "8796541230",
+    "image": "images/doc2.jpg",
+    "about": "Experienced dermatologist specializing in acne, eczema and cosmetic procedures.",
+    "reviews": [
+      {
+        "patient": "Anita",
+        "rating": 5,
+        "comment": "Great skin treatment."
+      }
+    ]
+  },
+
+  {
+    "id": 3,
+    "name": "Dr. Sameer Gupta",
+    "qualification": "MD, DM - Neurology",
+    "specialization": "Neurologist",
+    "experience": "15 Years",
+    "rating": 4.5,
+    "fee": 600,
+    "location": "Chennai, Tamil Nadu",
+    "address": "Apollo Hospitals, Greams Road, Chennai",
+    "contact": "9591234780",
+    "image": "images/doc3.jpg",
+    "about": "Senior neurologist with expertise in stroke and epilepsy care.",
+    "reviews": [
+      {
+        "patient": "Kumar",
+        "rating": 4,
+        "comment": "Good diagnosis and follow-up."
+      }
+    ]
+  },
+
+  {
+    "id": 4,
+    "name": "Dr. Varun Kumar",
+    "qualification": "MS Orthopedics",
+    "specialization": "Orthopedic Surgeon",
+    "experience": "7 Years",
+    "rating": 4.3,
+    "fee": 450,
+    "location": "Pune, Maharashtra",
+    "address": "Ruby Hall Clinic, Pune",
+    "contact": "9090878787",
+    "image": "images/doc4.jpg",
+    "about": "Specialist in joint replacement and sports injuries.",
+    "reviews": [
+      {
+        "patient": "Asha",
+        "rating": 4,
+        "comment": "Good surgical outcome."
+      }
+    ]
+  },
+
+  {
+    "id": 5,
+    "name": "Dr. Neha Patel",
+    "qualification": "MBBS, MD - Pediatrics",
+    "specialization": "Pediatrician",
+    "experience": "9 Years",
+    "rating": 4.9,
+    "fee": 550,
+    "location": "Hyderabad, Telangana",
+    "address": "Rainbow Children's Hospital, Banjara Hills, Hyderabad",
+    "contact": "9012345678",
+    "image": "images/doc5.jpg",
+    "about": "Pediatrician focusing on newborn care and immunizations.",
+    "reviews": [
+      {
+        "patient": "Megha",
+        "rating": 5,
+        "comment": "Very caring with kids."
+      }
+    ]
+  },
+
+  {
+    "id": 6,
+    "name": "Dr. Rohit Jain",
+    "qualification": "BDS, MDS - Dentistry",
+    "specialization": "Dentist",
+    "experience": "6 Years",
+    "rating": 4.7,
+    "fee": 400,
+    "location": "Mumbai, Maharashtra",
+    "address": "Smile Dental Care, Andheri West, Mumbai",
+    "contact": "9023456781",
+    "image": "images/doc6.jpg",
+    "about": "Dentist experienced in root canal, crowns and cosmetic dentistry.",
+    "reviews": [
+      {
+        "patient": "Sunita",
+        "rating": 5,
+        "comment": "Painless treatment and friendly staff."
+      }
+    ]
+  },
+
+  {
+    "id": 7,
+    "name": "Dr. Anjali Menon",
+    "qualification": "MBBS, MS - ENT",
+    "specialization": "ENT Specialist",
+    "experience": "12 Years",
+    "rating": 4.4,
+    "fee": 500,
+    "location": "Kochi, Kerala",
+    "address": "Aster Medcity, Kochi",
+    "contact": "9334455667",
+    "image": "images/doc7.jpg",
+    "about": "Expert in sinus, ear surgery and pediatric ENT problems.",
+    "reviews": [
+      {
+        "patient": "Ramesh",
+        "rating": 4,
+        "comment": "Solved my chronic sinus issue."
+      }
+    ]
+  },
+
+  {
+    "id": 8,
+    "name": "Dr. Kavita Sharma",
+    "qualification": "MBBS, MD - General Medicine",
+    "specialization": "General Physician",
+    "experience": "11 Years",
+    "rating": 4.6,
+    "fee": 350,
+    "location": "Delhi, India",
+    "address": "Max Hospital, Saket, Delhi",
+    "contact": "9988776655",
+    "image": "images/doc8.jpg",
+    "about": "General physician for routine checkups, infections and long-term care.",
+    "reviews": [
+      {
+        "patient": "Aman",
+        "rating": 5,
+        "comment": "Very thorough and explains well."
+      }
+    ]
+  },
+
+  {
+    "id": 9,
+    "name": "Dr. Priya Rao",
+    "qualification": "MBBS, DGO - Gynecology",
+    "specialization": "Gynecologist",
+    "experience": "10 Years",
+    "rating": 4.8,
+    "fee": 600,
+    "location": "Hyderabad, Telangana",
+    "address": "Care Hospitals, Hitech City, Hyderabad",
+    "contact": "9770011223",
+    "image": "images/doc9.jpg",
+    "about": "Experienced gynecologist for pregnancy care and women's health.",
+    "reviews": [
+      {
+        "patient": "Latha",
+        "rating": 5,
+        "comment": "Warm and supportive during pregnancy."
+      }
+    ]
+  },
+
+  {
+    "id": 10,
+    "name": "Dr. Arjun Iyer",
+    "qualification": "MBBS, MD - Psychiatry",
+    "specialization": "Psychiatrist",
+    "experience": "14 Years",
+    "rating": 4.7,
+    "fee": 650,
+    "location": "Bangalore, Karnataka",
+    "address": "NIMHANS Hospital, Bangalore",
+    "contact": "9887766554",
+    "image": "images/doc10.jpg",
+    "about": "Psychiatrist focusing on anxiety, depression and adolescent issues.",
+    "reviews": [
+      {
+        "patient": "Neel",
+        "rating": 5,
+        "comment": "Helped me a lot with anxiety."
+      }
+    ]
+  }
+]
